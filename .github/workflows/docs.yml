@@ -13,4 +13,4 @@ jobs:
   build-docs:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Docs changed on $GITHUB_REF_NAME"
+      - run: exit 1
