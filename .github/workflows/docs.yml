@@ -1,0 +1,16 @@
+name: docs
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+      - '!feature/**-wip'
+    paths:
+      - 'docs/**'
+
+jobs:
+  build-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Docs changed on $GITHUB_REF_NAME"
