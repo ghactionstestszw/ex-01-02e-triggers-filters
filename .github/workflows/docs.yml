@@ -8,8 +8,6 @@ on:
       - '!feature/**-wip'
     paths:
       - 'docs/**'
-  schedule:
-    - cron: '*/5 * * * *'
 
 jobs:
   build-docs:
