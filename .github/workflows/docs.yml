@@ -6,6 +6,7 @@ on:
       - main
       - 'feature/**'
       - '!feature/**-wip'
+    branches-ignore: ['feature/**-wip']
     paths:
       - 'docs/**'
 
