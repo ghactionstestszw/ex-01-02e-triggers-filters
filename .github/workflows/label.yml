@@ -9,6 +9,7 @@ jobs:
     if: github.event.label.name == 'deploy'
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Preview for PR #$PR"
+      - run: |
+          echo "Preview for PR #$PR"
         env:
           PR: ${{ github.event.pull_request.number }}
