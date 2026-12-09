@@ -1,0 +1,14 @@
+name: after-docs
+on:
+  workflow_run:
+    workflows: [docs]
+    types: [completed]
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "docs run $RUN_ID finished with $CONCLUSION on $HEAD_BRANCH"
+        env:
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
